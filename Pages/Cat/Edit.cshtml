@@ -1,0 +1,47 @@
+@page
+@model PusaWeb.Pages.Cat.EditModel
+@{
+    ViewData["Title"] = "I-edit ang Pusa";
+}
+
+<h1>I-edit ang Pusa 🐾</h1>
+
+<form method="post">
+    <input type="hidden" asp-for="Pusa.CatId" />
+
+    <div class="mb-3">
+        <label>CatName</label>
+        <input asp-for="Pusa.CatName" class="form-control" />
+    </div>
+    
+    <div class="mb-3">
+        <label>Breed</label>
+        <input asp-for="Pusa.BreedName" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Pinagmulan</label>
+        <input asp-for="Pusa.Origin" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Deskripsyon</label>
+        <textarea asp-for="Pusa.Description" class="form-control"></textarea>
+    </div>
+    <div class="mb-3">
+        <label>Haba ng Buhay</label>
+        <input asp-for="Pusa.LifeSpan" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Temperamento</label>
+        <input asp-for="Pusa.Temperement" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Image URL</label>
+        <input asp-for="Pusa.ImageUrl" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">💾 I-save</button>
+    <a asp-page="Index" class="btn btn-secondary">↩ Bumalik</a>
+
+   
+
+</form>

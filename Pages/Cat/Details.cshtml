@@ -1,0 +1,22 @@
+@page "{id:int}"
+@model PusaWeb.Pages.Cat.DetailsModel
+
+<h2>Cat Details</h2>
+
+@if (Model.Pusa != null)
+{
+    <div>
+        <h3>@Model.Pusa.BreedName</h3>
+        <img src="@Model.Pusa.ImageUrl" alt="@Model.Pusa.BreedName" width="200" />
+        <p><strong>Origin:</strong> @Model.Pusa.Origin</p>
+        <p><strong>Description:</strong> @Model.Pusa.Description</p>
+        <p><strong>Life Span:</strong> @Model.Pusa.LifeSpan</p>
+        <p><strong>Temperament:</strong> @Model.Pusa.Temperement</p>
+    </div>
+}
+else
+{
+    <p>Wala pong pusa na may ganyang ID.</p>
+}
+
+<a asp-page="./Index">← Back to List</a>

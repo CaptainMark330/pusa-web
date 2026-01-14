@@ -1,0 +1,67 @@
+@page
+@model PusaWeb.Pages.Cat.CreateModel
+@{
+    ViewData["Title"] = "Magdagdag ng Pusa";
+}
+<style>
+    .bg-glass {
+        background: rgba(255, 182, 193, 0.3);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .custom-input {
+        border: 1px solid #ffb6c1;
+        background-color: rgba(255, 255, 255, 0.5);
+        color: #000;
+    }
+
+    .custom-input:focus {
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: none;
+    }
+</style>
+
+<div
+    style="background-image: url('/images/Beluga.png'); background-size: cover; background-position: center; min-height: 100vh; padding: 60px 20px;">
+    <div class="container d-flex justify-content-center align-items-center">
+        <div class="bg-glass p-5 rounded-4 shadow text-white" style="width: 100%; max-width: 600px;">
+            <h2 class="text-center mb-4 fw-bold">🐾 Register Cat</h2>
+
+            <form method="post" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label>Cat Name</label>
+                    <input type="text" name="CatName" class="form-control custom-input" />
+                </div>
+
+                <div class=" mb-3">
+                    <label>Origin</label>
+                    <input type="text" name="Origin" class="form-control custom-input">
+                </div>
+
+                <div class="mb-3">
+                    <label>Description</label>
+                    <input type="text" name="Description" class="form-control custom-input">
+                </div>
+
+                <div class="mb-3">
+                    <label>LifeSpan</label>
+                    <input type="text" name="LifeSpan" class="form-control custom-input>
+                  </div>
+
+
+                <div class=" mb-3">
+                    <label>Breed</label>
+                    <input type="text" name="BreedName" class="form-control custom-input" />
+                </div>
+                <!-- Add other fields here -->
+                <div class="mb-3">
+                    <label>Upload Image</label>
+                    <input type="file" name="ImageFile" class="form-control custom-input" accept="image/*" />
+                </div>
+
+                <button type="submit" class="btn btn-light mt-3 w-100 fw-bold">➕ Add Cat</button>
+            </form>
+        </div>
+    </div>
+</div>

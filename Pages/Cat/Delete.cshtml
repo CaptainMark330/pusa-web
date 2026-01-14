@@ -1,0 +1,26 @@
+@page "{id:int}"
+@model PusaWeb.Pages.Cat.DeleteModel
+@{
+    ViewData["Title"] = "Tanggalin ang Pusa";
+}
+
+<h1>❌ Tanggalin ang Pusa</h1>
+
+<div class="alert alert-danger">
+    Sigurado ka bang gusto mong tanggalin ang pusa na ito?
+</div>
+
+<div>
+    <strong>Breed:</strong> @Model.Pusa.BreedName<br />
+    <strong>Pinagmulan:</strong> @Model.Pusa.Origin<br />
+    <strong>Deskripsyon:</strong> @Model.Pusa.Description<br />
+    <strong>Haba ng Buhay:</strong> @Model.Pusa.LifeSpan<br />
+    <strong>Temperamento:</strong> @Model.Pusa.Temperement<br />
+    <strong>Larawan:</strong><br />
+    <img src="@Model.Pusa.ImageUrl" width="150" height="150" />
+</div>
+
+<form method="post" class="mt-3">
+    <button type="submit" class="btn btn-danger">🗑️ Tanggalin</button>
+    <a asp-page="Index" class="btn btn-secondary">↩ Bumalik</a>
+</form>

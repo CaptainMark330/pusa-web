@@ -1,0 +1,65 @@
+@page
+@model PusaWeb.Pages.AboutModel
+@{
+    ViewData["Title"] = "About";
+}
+
+<!-- 🐱 Full Background Image (Full Screen) -->
+<style>
+    .about-bg {
+        background-image: url('/images/Ginger2.webp');
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+        width: 100vw;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+    }
+    .about-content {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 20px;
+    }
+    .about-glass {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 40px;
+        max-width: 900px;
+        color: white;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        position: relative;
+    }
+</style>
+
+<div class="about-bg"></div>
+<div class="about-content">
+    <div class="about-glass">
+        <h1 class="text-center fw-bold mb-4">About CatHub 🐾</h1>
+
+        <p class="lead text-center">
+            CatHub is not just a website about cats — it's a tribute to love, inspiration, and resilience.
+        </p>
+
+        <p>
+            This site is lovingly dedicated to <strong>Kyla</strong>, a proud cat lover whose compassion and strength gave birth to this project. Her love for cats is pure and unconditional — finding comfort in every purr, and joy in every gentle paw.
+        </p>
+
+        <p>
+            Even in the middle of life’s storms, Kyla remains unwavering. Her resilience in the face of hardships, and her big heart for all living beings — especially cats — is something that inspired me deeply. She reminded me that we can always choose to care, to give, and to build — even when it’s hard.
+        </p>
+
+        <p>
+            CatHub was created not just to showcase breeds, but to mirror this Kyla's spirit — kind, strong, and full of love. Every detail here is made with her in mind. This is for you, Kyla.
+        </p>
+
+        <p class="text-center mt-5">
+            💖 <em>Thank you for being my inspiration.</em>
+        </p>
+    </div>
+</div>

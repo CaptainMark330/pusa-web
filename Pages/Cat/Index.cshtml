@@ -1,0 +1,111 @@
+@page
+@model PusaWeb.Pages.Cat.IndexModel
+
+@{
+    ViewData["Title"] = "Cat Library";
+}
+
+<!-- 🌸 Fullscreen Background Image -->
+<div
+    style="background-image: url('/Images/Friends2.webp'); background-size: cover; background-position: center; min-height: 100vh; wi padding: 50px 20px;">
+
+    <!-- 🔷 Header -->
+    <div class="container mb-5">
+        <div class="text-center bg-glass rounded-4 p-4 shadow">
+            <h1 class="fw-bold text-white">🐾 Cat ID Library</h1>
+            <p class="text-white">Meet the cats, discover their charm!</p>
+        </div>
+    </div>
+
+    <!-- 🐱 Cat ID Cards -->
+    <div class="container">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            @foreach (var pusa in Model.MgaPusa)
+            {
+                <div class="col">
+                    <div
+                        class="card id-card text-dark border-0 shadow-lg rounded-4 h-100 d-flex flex-column justify-content-between">
+
+                        <!-- 🐾 Paw Icon -->
+                        <div class="text-center mt-3">
+                            <span style="font-size: 2rem;">🐾</span>
+                        </div>
+
+                        <!-- Square Cat Image -->
+                        @if (!string.IsNullOrEmpty(pusa.ImageUrl))
+                        {
+                            <img src="@pusa.ImageUrl" class="card-img-top mx-auto d-block mt-2 rounded-3" alt="@pusa.BreedName"
+                                style="height: 180px; width: 180px; object-fit: cover; border: 3px solid white;" />
+                        }
+                        else
+                        {
+                            <div class="bg-light text-dark d-flex justify-content-center align-items-center rounded-3 mx-auto mt-2"
+                                style="height: 180px; width: 180px;">
+                                No Image
+                            </div>
+                        }
+
+                        <!-- Cat Info -->
+                        <div class="card-body px-4 text-center">
+                            <p class="mb-1"><strong>CatName:</strong> @pusa.CatName</p>
+                            <p class="mb-1"><strong>Breed Name:</strong> @pusa.BreedName</p>
+                            <p class="mb-1"><strong>Origin:</strong> @pusa.Origin</p>
+                            <p class="mb-1"><strong>Lifespan:</strong> @pusa.LifeSpan</p>
+                            <p class="mb-1"><strong>Temperament:</strong> @pusa.Temperement</p>
+                            <p class="mb-1"><strong>Description:</strong> @pusa.Description</p>
+                        
+
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="card-footer bg-transparent d-flex justify-content-around">
+                            <a asp-page="Edit" asp-route-id="@pusa.CatId" class="btn btn-sm btn-outline-dark px-3">✏️
+                                Edit</a>
+                            <a asp-page="Delete" asp-route-id="@pusa.CatId" class="btn btn-sm btn-dark text-white px-3">🗑
+                                Delete</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- 🌸 Styles -->
+<style>
+    .bg-glass {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .id-card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        height: 100%;
+        /* consistent height */
+        transition: transform 0.3s ease-in-out;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .id-card:hover {
+        transform: scale(1.03);
+
+    }
+
+    .card-footer a.btn {
+        font-weight: 500;
+    }
+
+    .btn-dark {
+        background: rgba(255, 255, 255, 0.1);
+        border: none;
+    }
+
+    .btn-outline-dark:hover,
+    .btn-dark:hover {
+        opacity: 0.85;
+    }
+</style>

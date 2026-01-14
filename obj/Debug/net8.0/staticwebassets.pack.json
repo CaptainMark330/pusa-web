@@ -1,0 +1,357 @@
+{
+  "Files": [
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\PusaWeb.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PusaWeb.bundle.scp.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\1bc721f3-0039-4d32-a83e-efd48a667abb.jpg",
+      "PackagePath": "staticwebassets\\Images\\1bc721f3-0039-4d32-a83e-efd48a667abb.jpg"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\395d8a8b-18fe-4153-a1f9-3e8bfb66a0f0.jpg",
+      "PackagePath": "staticwebassets\\Images\\395d8a8b-18fe-4153-a1f9-3e8bfb66a0f0.jpg"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\409b9b38-f9c9-4071-ad1b-63e1a10cde5b.webp",
+      "PackagePath": "staticwebassets\\Images\\409b9b38-f9c9-4071-ad1b-63e1a10cde5b.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\BackCat.png",
+      "PackagePath": "staticwebassets\\Images\\BackCat.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Beluga.png",
+      "PackagePath": "staticwebassets\\Images\\Beluga.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Cry.png",
+      "PackagePath": "staticwebassets\\Images\\Cry.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Ethel.png",
+      "PackagePath": "staticwebassets\\Images\\Ethel.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Friends.webp",
+      "PackagePath": "staticwebassets\\Images\\Friends.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Friends2.webp",
+      "PackagePath": "staticwebassets\\Images\\Friends2.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Ginger.jpg",
+      "PackagePath": "staticwebassets\\Images\\Ginger.jpg"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Ginger2.webp",
+      "PackagePath": "staticwebassets\\Images\\Ginger2.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Huh.png",
+      "PackagePath": "staticwebassets\\Images\\Huh.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Maxwell.png",
+      "PackagePath": "staticwebassets\\Images\\Maxwell.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\OIIA.png",
+      "PackagePath": "staticwebassets\\Images\\OIIA.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Rigby.png",
+      "PackagePath": "staticwebassets\\Images\\Rigby.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Scotish.png",
+      "PackagePath": "staticwebassets\\Images\\Scotish.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Stack.webp",
+      "PackagePath": "staticwebassets\\Images\\Stack.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\Tilapia.png",
+      "PackagePath": "staticwebassets\\Images\\Tilapia.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\a3dff8cd-bf37-4173-8c5c-57b6eb776a1a.png",
+      "PackagePath": "staticwebassets\\Images\\a3dff8cd-bf37-4173-8c5c-57b6eb776a1a.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\b06f2543-81d8-4cda-a874-3a5f946d1b5d.jpg",
+      "PackagePath": "staticwebassets\\Images\\b06f2543-81d8-4cda-a874-3a5f946d1b5d.jpg"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\black.webp",
+      "PackagePath": "staticwebassets\\Images\\black.webp"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\cbabdc67-a4dc-4b0b-beb4-c0abc3f3f626.png",
+      "PackagePath": "staticwebassets\\Images\\cbabdc67-a4dc-4b0b-beb4-c0abc3f3f626.png"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\Images\\d1a745ab-1579-4dff-9282-dab8e383d3bc.jpg",
+      "PackagePath": "staticwebassets\\Images\\d1a745ab-1579-4dff-9282-dab8e383d3bc.jpg"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "c:\\Users\\HP\\Documents\\PusaWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PusaWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PusaWeb.props",
+      "PackagePath": "build\\PusaWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PusaWeb.props",
+      "PackagePath": "buildMultiTargeting\\PusaWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PusaWeb.props",
+      "PackagePath": "buildTransitive\\PusaWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
